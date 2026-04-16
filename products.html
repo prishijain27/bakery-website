@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products - Sweet Crumbs</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff8f0;
+}
+
+/* HERO */
+.products-hero {
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1559628233-7f2a5f54e2b6') no-repeat center;
+  background-size: cover;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.products-hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+}
+
+.products-content {
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+/* CARDS */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.section {
+  padding: 50px 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #fff8f0;
+}
+
+footer {
+  background-color: #fff8f0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+<div class="container">
+<a class="navbar-brand fw-bold" href="index.html">Sweet Crumbs</a>
+<div>
+<a class="nav-link d-inline" href="index.html">Home</a>
+<a class="nav-link d-inline" href="about.html">About</a>
+<a class="nav-link d-inline" href="products.html">Products</a>
+<a class="nav-link d-inline" href="contact.html">Contact</a>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="products-hero">
+<div class="products-content">
+<h1>Our Products</h1>
+<p>Delicious treats made with love 🍰</p>
+</div>
+</div>
+
+<!-- PRODUCTS -->
+<div class="container section">
+<div class="row g-4">
+
+<!-- Cupcakes -->
+<div class="col-md-3">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1559628233-7f2a5f54e2b6" class="card-img-top">
+<div class="card-body text-center">
+<h5>Cupcakes</h5>
+<p>Soft, creamy & delightful</p>
+</div>
+</div>
+</div>
+
+<!-- Chocolate Cake -->
+<div class="col-md-3">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" class="card-img-top">
+<div class="card-body text-center">
+<h5>Chocolate Cake</h5>
+<p>Rich and indulgent</p>
+</div>
+</div>
+</div>
+
+<!-- Cookies -->
+<div class="col-md-3">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e" class="card-img-top">
+<div class="card-body text-center">
+<h5>Cookies</h5>
+<p>Crunchy and freshly baked</p>
+</div>
+</div>
+</div>
+
+<!-- Bread & Loaves -->
+<div class="col-md-3">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509440159596-0249088772ff" class="card-img-top">
+<div class="card-body text-center">
+<h5>Breads & Loaves</h5>
+<p>Fresh from the oven</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<footer class="text-center p-3">
+<p>© 2026 Sweet Crumbs Bakery</p>
+</footer>
+
+</body>
+</html>
